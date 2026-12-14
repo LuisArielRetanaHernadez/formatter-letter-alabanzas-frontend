@@ -1,0 +1,9 @@
+.menu_list {
+    margin: 0;
+    display: flex;
+    list-style: none;
+}
+
+.menu_list-item--kaleo {
+    font-size: 1.3em;
+}

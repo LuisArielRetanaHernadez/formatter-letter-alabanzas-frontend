@@ -1,4 +1,5 @@
 import { Box, Grid } from "@mui/material"
+import Menu from "../../components/Menu/Menu"
 
 
 const BaseLayout = (props) => {
@@ -8,7 +9,7 @@ const BaseLayout = (props) => {
             <Grid container >
 
                 <Grid size={12}>
-                    Header
+                    <Menu />
                 </Grid>
 
                 <Grid size={12}>
