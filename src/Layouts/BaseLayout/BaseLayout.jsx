@@ -1,27 +1,26 @@
-import { Box, Grid } from "@mui/material"
 import Menu from "../../components/Menu/Menu"
+
+import './BaseLayout.css'
 
 
 const BaseLayout = (props) => {
 
     return (
-        <Box sx={{ flexGrow: 1 }}>
-            <Grid container >
+        <section className="BaseLayout">
 
-                <Grid size={12}>
-                    <Menu />
-                </Grid>
+            <div className="BaseLayout__header">
+                <Menu/>
+            </div>
 
-                <Grid size={12}>
-                    {props.children}
-                </Grid>
+            <main className="BaseLayout__main">
+                {props.children}
+            </main>
 
-                <Grid size={12}>
-                    Footer
-                </Grid>
-                
-            </Grid>
-        </Box>
+            <div className="BaseLayout__footer">
+                Footer
+            </div>
+            
+        </section>
     )
 }
 

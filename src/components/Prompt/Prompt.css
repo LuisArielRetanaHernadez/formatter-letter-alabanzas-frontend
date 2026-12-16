@@ -1,0 +1,32 @@
+.form_ia {
+    background-color: blue;
+    height: max-content;
+    max-height: 100%;
+}
+
+.form_ia__parametres {
+    background-color: rgb(49, 153, 49);
+    display: flex;
+    justify-content: center;
+    column-gap: 10px;
+}
+
+.form_ia__formatter-letter {
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form_ia__field-formatter {
+    background-color: aqua;
+    width: 60%;
+}
+
+.form_ia__button-submit {
+    width: max-content;
+    height: max-content;
+    padding: 20px 25px;
+    border: 0px;
+    background-color: red;
+}

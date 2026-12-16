@@ -4,6 +4,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import BaseLayout from './Layouts/BaseLayout/BaseLayout'
+import FormatterAndSearchLetter from './components/Pages/FormatterAndSearchLetter'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -11,7 +12,7 @@ function App() {
   return (
     <>
       <BaseLayout >
-        main
+        <FormatterAndSearchLetter />
       </BaseLayout>
     </>
   )
