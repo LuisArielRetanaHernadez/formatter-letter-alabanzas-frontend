@@ -1,0 +1,19 @@
+.box-chat {
+    min-height: 0;
+    max-height: 100%;
+    background-color: rebeccapurple;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.box-chat--modern-scroll::-webkit-scrollbar {
+    width: 6px;
+    background-color: rgb(17, 17, 17);
+}
+
+.box-chat--modern-scroll::-webkit-scrollbar-thumb {
+    background-color: rgb(68, 68, 68);
+    border-radius: 6px;
+
+}
