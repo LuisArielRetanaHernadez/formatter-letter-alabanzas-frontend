@@ -1,0 +1,12 @@
+.message {
+    width: max-content;
+    max-width: 70%;
+    padding: 6px;
+    margin-top: 12px;
+    background-color: aliceblue;
+}
+
+.message--me {
+    margin-left: auto;
+    background-color: red;
+}
